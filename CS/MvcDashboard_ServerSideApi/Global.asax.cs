@@ -27,9 +27,9 @@ namespace MvcDashboard_ServerSideApi {
                 DashboardConfigurator salesConfigurator = new DashboardConfigurator();
                 salesConfigurator.SetDashboardStorage(new DashboardFileStorage(@"~/App_Data/Sales"));
                 salesConfigurator.ConfigureDataConnection += (s, e) => {
-                    string databasePath = HostingEnvironment.MapPath("~/App_Data/nwind.mdb");
+                    string databasePath = HostingEnvironment.MapPath("~/App_Data/nwind.db");
                     if (e.ConnectionName == "Northwind connection")
-                        e.ConnectionParameters = new Access97ConnectionParameters(databasePath, "", "");
+                        e.ConnectionParameters = new SQLiteConnectionParameters(databasePath, "");
                 };
                 return new DefaultDashboardController(salesConfigurator);
             }

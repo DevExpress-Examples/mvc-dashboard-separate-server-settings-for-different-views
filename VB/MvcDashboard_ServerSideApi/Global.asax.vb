@@ -31,9 +31,9 @@ Namespace MvcDashboard_ServerSideApi
 				Dim salesConfigurator As New DashboardConfigurator()
 				salesConfigurator.SetDashboardStorage(New DashboardFileStorage("~/App_Data/Sales"))
 				AddHandler salesConfigurator.ConfigureDataConnection, Sub(s, e)
-					Dim databasePath As String = HostingEnvironment.MapPath("~/App_Data/nwind.mdb")
+					Dim databasePath As String = HostingEnvironment.MapPath("~/App_Data/nwind.db")
 					If e.ConnectionName = "Northwind connection" Then
-						e.ConnectionParameters = New Access97ConnectionParameters(databasePath, "", "")
+						e.ConnectionParameters = New SQLiteConnectionParameters(databasePath, "")
 					End If
 				End Sub
 				Return New DefaultDashboardController(salesConfigurator)

@@ -20,7 +20,7 @@
     <Chart ComponentName="chartDashboardItem1" Name="Chart 1" DataSource="DataSource1" DataMember="SalesPerson">
       <DataItems>
         <Dimension DataMember="OrderDate" DateTimeGroupInterval="MonthYear" DefaultId="DataItem1" />
-        <Measure DataMember="Extended Price" DefaultId="DataItem0" />
+        <Measure DataMember="ExtendedPrice" DefaultId="DataItem0" />
         <Dimension DataMember="Country" DefaultId="DataItem2" />
       </DataItems>
       <SeriesDimensions>
@@ -41,7 +41,7 @@
     </Chart>
     <Pie ComponentName="pieDashboardItem1" Name="Pie 1" DataSource="DataSource1" DataMember="SalesPerson">
       <DataItems>
-        <Measure DataMember="Extended Price" DefaultId="DataItem0" />
+        <Measure DataMember="ExtendedPrice" DefaultId="DataItem0" />
         <Dimension DataMember="Country" DefaultId="DataItem1" />
       </DataItems>
       <Arguments>
