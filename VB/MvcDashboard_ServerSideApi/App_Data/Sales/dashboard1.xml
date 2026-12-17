@@ -19,8 +19,8 @@
   <Items>
     <Grid ComponentName="gridDashboardItem1" Name="Grid 1" DataSource="DataSource1" DataMember="SalesPerson">
       <DataItems>
-        <Dimension DataMember="Sales Person" DefaultId="DataItem0" />
-        <Measure DataMember="Extended Price" DefaultId="DataItem1" />
+        <Dimension DataMember="FullName" DefaultId="DataItem0" />
+        <Measure DataMember="ExtendedPrice" DefaultId="DataItem1" />
       </DataItems>
       <GridColumns>
         <GridDimensionColumn>
@@ -34,7 +34,7 @@
     </Grid>
     <Chart ComponentName="chartDashboardItem1" Name="Chart 1" DataSource="DataSource1" DataMember="SalesPerson">
       <DataItems>
-        <Measure DataMember="Extended Price" DefaultId="DataItem0" />
+        <Measure DataMember="ExtendedPrice" DefaultId="DataItem0" />
         <Dimension DataMember="OrderDate" DefaultId="DataItem1" />
       </DataItems>
       <Arguments>
@@ -53,7 +53,7 @@
     <Card ComponentName="cardDashboardItem1" Name="Cards 1" DataSource="DataSource1" DataMember="SalesPerson">
       <DataItems>
         <Dimension DataMember="Country" DefaultId="DataItem0" />
-        <Measure DataMember="Extended Price" DefaultId="DataItem1" />
+        <Measure DataMember="ExtendedPrice" DefaultId="DataItem1" />
         <Dimension DataMember="OrderDate" DateTimeGroupInterval="QuarterYear" DefaultId="DataItem2" />
       </DataItems>
       <SeriesDimensions>
